@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DayGlass — Privacy Policy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: #0d0d0f;
+      color: rgba(255,255,255,0.82);
+      min-height: 100vh;
+      padding: 48px 24px 80px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .header {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .app-name {
+      font-size: 28px;
+      font-weight: 600;
+      color: rgba(255,255,255,0.95);
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .page-title {
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.35);
+      margin-bottom: 12px;
+    }
+
+    .last-updated {
+      font-size: 12px;
+      color: rgba(255,255,255,0.28);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(80,220,130,0.1);
+      border: 1px solid rgba(80,220,130,0.25);
+      border-radius: 20px;
+      padding: 5px 12px;
+      font-size: 12px;
+      color: rgba(100,220,140,0.9);
+      margin-top: 16px;
+      font-weight: 500;
+    }
+
+    .badge::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: rgba(80,220,130,0.8);
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-size: 15px;
+      font-weight: 600;
+      color: rgba(255,255,255,0.9);
+      letter-spacing: -0.01em;
+      margin-bottom: 12px;
+    }
+
+    p {
+      font-size: 14px;
+      font-weight: 300;
+      color: rgba(255,255,255,0.65);
+      margin-bottom: 12px;
+    }
+
+    ul {
+      list-style: none;
+      margin: 8px 0 12px;
+      padding: 0;
+    }
+
+    ul li {
+      font-size: 14px;
+      font-weight: 300;
+      color: rgba(255,255,255,0.65);
+      padding: 6px 0 6px 20px;
+      position: relative;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+
+    ul li:last-child {
+      border-bottom: none;
+    }
+
+    ul li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: rgba(255,255,255,0.2);
+      font-weight: 300;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-top: 8px;
+    }
+
+    a {
+      color: rgba(255,255,255,0.6);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: rgba(255,255,255,0.9);
+    }
+
+    .divider {
+      height: 1px;
+      background: rgba(255,255,255,0.07);
+      margin: 40px 0;
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.07);
+    }
+
+    .footer-brand {
+      font-size: 12px;
+      color: rgba(255,255,255,0.25);
+      font-weight: 500;
+    }
+
+    .footer-version {
+      font-size: 11px;
+      color: rgba(255,255,255,0.18);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="header">
+      <div class="page-title">Privacy Policy</div>
+      <div class="app-name">DayGlass</div>
+      <div class="last-updated">Last updated: March 30, 2026</div>
+      <div class="badge">No data collected</div>
+    </div>
+
+    <section>
+      <h2>Overview</h2>
+      <p>DayGlass is a fully offline journaling app. We do not collect, store, transmit, or share any personal data. Everything you write stays on your device.</p>
+    </section>
+
+    <section>
+      <h2>Data We Collect</h2>
+      <p>We collect nothing. DayGlass has no servers, no databases, no analytics, no advertising, and no user accounts. Your journal entries, settings, and PIN are stored locally on your device only and are never transmitted anywhere.</p>
+    </section>
+
+    <section>
+      <h2>Data Stored on Your Device</h2>
+      <p>DayGlass stores the following information locally on your device using your device's built-in storage:</p>
+      <div class="card">
+        <ul>
+          <li>Journal entries you write</li>
+          <li>App settings such as your chosen location, time of day, and sound preferences</li>
+          <li>Your PIN (stored as a secure hash, not readable text)</li>
+          <li>DayGlass+ purchase status</li>
+        </ul>
+      </div>
+      <p style="margin-top: 14px;">This data never leaves your device. Uninstalling the app permanently deletes all of it.</p>
+    </section>
+
+    <section>
+      <h2>Third Party Services</h2>
+      <p>DayGlass does not integrate with any third party analytics, advertising, or data collection services. The only third party involved is Google Play, which handles payment processing for DayGlass+ purchases under Google's own privacy policy.</p>
+    </section>
+
+    <section>
+      <h2>Children's Privacy</h2>
+      <p>DayGlass does not knowingly collect any information from anyone, including children under the age of 13. As no data is collected, the app is safe for all ages.</p>
+    </section>
+
+    <section>
+      <h2>Your Rights</h2>
+      <p>Since we hold no data about you, there is nothing to access, export, or delete beyond what is already on your own device. You can delete all app data at any time by uninstalling DayGlass.</p>
+    </section>
+
+    <section>
+      <h2>Changes to This Policy</h2>
+      <p>If we update this policy, the new version will be posted at this URL with an updated date at the top.</p>
+    </section>
+
+    <div class="divider"></div>
+
+    <section>
+      <h2>Contact</h2>
+      <p>If you have any questions about this privacy policy, please contact us at:<br />
+      <a href="mailto:zenstudios.app@gmail.com">zenstudios.app@gmail.com</a></p>
+    </section>
+
+    <div class="footer">
+      <span class="footer-brand">© 2026 ZenStudios</span>
+      <span class="footer-version">Version 1.0.0</span>
+    </div>
+
+  </div>
+</body>
+</html>
